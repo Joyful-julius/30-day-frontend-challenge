@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms</title>
+</head>
+<body>
+    <form action="#" method="post">
+        <fieldset>
+            <legend><strong>Student details</strong></legend>
+
+            <br>
+
+            <label for="fullname">Fullname:</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter fullname" required>
+            
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter email" required>
+            
+            <br><br>
+
+            <label for="password">password:</label>
+            <input type="password" id="password" name="password" placeholder="Enter password" required>
+            
+            <br><br>
+
+            <label for="date">Date of birth:</label>
+            <input type="date" id="date" name="date" required>
+            
+            <br><br>
+
+            <p>Select your gender:</p>
+            <input type="radio" id="male" name="gender">
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender">
+            <label for="female">Female</label>
+
+            <br><br>
+
+            <label for="course">Select your course:</label>
+            <select name="course" id="course">
+
+                <option value="">Choose course</option>
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="Javascript">Javascript</option>
+
+            </select>
+
+            <p>Select your interests:</p>
+            <input type="checkbox" name="interests" value="Design"> Design
+            <input type="checkbox" name="interests" value="HTML"> HTML
+            <input type="checkbox" name="interests" value="Music"> Music
+
+            <br><br>
+
+            <label for="message">Send message:</label><br>
+            <textarea name="message"id="message" placeholder="Enter your message" rows="4" cols="40"></textarea>
+
+            <br>
+
+            <button type="submit">submit</button>
+        </fieldset>
+
+        
+    </form>
+</body>
+</html>
