@@ -1,0 +1,48 @@
+body {
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.6;
+    text-align: left;
+    letter-spacing: normal;
+    background-color: #F2F5F7;
+}
+
+.card {
+    background-color: rgb(255, 255, 255);
+}
+
+#main-title {
+    text-transform: uppercase;
+}
+
+h2, h3 {
+    font-family: "Montserrat", sans-serif;
+    color: #0b2a6b;
+}
+
+nav a {
+    color: #D99A42;
+}
+
+h1 {
+    font-family: "Montserrat", sans-serif;
+    text-transform: uppercase;
+}
+
+h3 {
+    text-transform: capitalize;
+}
+
+#top {
+    text-align: center;
+    color: #F2F5F7;
+    background-image: url(https://images.pexels.com/photos/26628057/pexels-photo-26628057.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+
+#top nav {
+    padding-bottom: 20px;
+
+}
