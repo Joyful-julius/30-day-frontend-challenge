@@ -1,0 +1,104 @@
+body {
+    margin: 0;
+}
+
+section {
+    min-height: 100vh;
+    padding: 40px;
+}
+
+.section-one {
+    background-color: #9ad0f9;
+    position: static;
+    top: 50px;
+}
+
+.section-two {
+    background-color: #f5c89e;
+    position: relative;
+}
+
+.section-three {
+    background-color: #acedac;
+}
+
+
+
+.practice-box {
+    width: 200px;
+    padding: 20px;
+    background-color: #173B57;
+    color: white;
+    border-radius: 8px;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.fixed-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 12px 20px;
+    background-color: #173B57;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.sticky-heading {
+    position: sticky;
+    top: 0;
+    background-color: #173B57;
+    color: white;
+    padding: 15px;
+}
+
+.box-one, .box-two {
+    width: 150px;
+    height: 100px;
+    padding: 20px;
+    color: white;
+    position: relative
+}
+
+.box-one {
+    background-color: blue;
+    z-index: 1;
+}
+
+.box-two {
+    background-color: red;
+    z-index: 2;
+    margin-top: -40px;
+    margin-left: 40px;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #173B57;
+    padding: 15px 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 16px;
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: red;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 20%;
+    font-size: 12px;
+    z-index: 2;
+}
