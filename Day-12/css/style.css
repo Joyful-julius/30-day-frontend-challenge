@@ -44,5 +44,22 @@ h3 {
 
 #top nav {
     padding-bottom: 20px;
-
 }
+
+.fixed-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 12px 20px;
+    background-color: #0b2a6b;
+    color: #F2F5F7;
+    text-decoration: none;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.navbar {
+        position: sticky;
+        top: 0;
+    }
