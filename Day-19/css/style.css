@@ -47,6 +47,10 @@ nav a {
     font-size: 15px;
 }
 
+nav a:hover {
+    color: #A65336;
+}
+
 /* LOGO STYLING */
 
 .logo {
@@ -463,8 +467,8 @@ img {
     font-size: 14px;
 }
 
-.footer-links:hover {
-    color: #D99A42;
+.footer-links a:hover {
+    color: #ffffff;
 }
 
 .copyright {
